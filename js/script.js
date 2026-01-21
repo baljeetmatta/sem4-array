@@ -162,7 +162,7 @@
 //print(10,20,30)
 //too many arguments
 
-let arr=[10,21,30];
+//let arr=[10,21,30];
 // let result=[];
 // arr.forEach(function(item){
 
@@ -189,15 +189,204 @@ let arr=[10,21,30];
 //         results.push(item);
 // })
 //return true
-let results=arr.filter(function(item){
-    if(item%2==0)
-        return true;
+// let results=arr.filter(function(item){
+//     if(item%2==0)
+//         return true;
    
 
 
-})
+// })
 
-console.log(results);
+// console.log(results);
+
+//FUNCTIONS
+
+//block of statements
+//SIGNATURE, PROTOTYPE
+//returntype name(arguments)
+// void display(char* msg)
+// function display(msg)//definition
+// {
+//     console.log("Display called ",msg);
+
+// }
+//display("Good Morning");//calling
+//C, C++
+//Too few arguments
+//display();
+// let a=10;
+// let b=20;
+// function sum(a,b)
+// {
+//     let c=a+b;
+//     console.log(c);
+//     return c;
+
+// }
+// let result=sum(10,20,30);
+// console.log(result);
+// function sum()
+// {
+
+//     //arguments
+//     let result=0;
+//     for(let i=0;i<arguments.length;i++)
+//     result+=arguments[i];
+
+//     console.log(result);
+
+//
+//console.log(arguments[i]);
+
+
+// }
+
+// //sum();
+// //sum(10);
+// sum(10,20);
+
+// function test(){
+
+//     let a=10;
+//    // console.log(b);
+//     var b=20;
+
+//     if (a>=10)
+//     {
+//        // console.log(b);
+//         var b=20;
+//         console.log(b);
+
+//     }
+
+//     console.log(a,b);
+// }
+// test();
+
+// function sum(a,b=0)
+// {
+//     return a+b;
+// }
+// console.log(sum(10));
+
+//function as expression
+
+// function test()
+// {
+
+// }
+// test();
+// let a=test;
+// console.log(a);
+
+
+// let add=function ()
+// {
+//     console.log("Add function");
+// }
+// let sum=10;
+// console.log(sum);
+// //console.log(add());
+// add();
+
+//short hand definition
+//add();
+// var add=()=>{
+//     console.log("Add ")
+// }
+// // var sum=(a,b)=>{
+
+// //     return a+b;
+// // }
+// var sum=(a,b)=>a+b;
+// //let display=(a)=> a*a;
+// //let display=a=>a*a;
+
+
+
+// console.log(sum(10,20));
+// console.log(display(10));
+
+
+
+
+// test();
+// function test()
+// {
+//     console.log("Test called");
+
+// }
+
+
+
+//OBJECTS
+// let obj={"name":"Code",
+//     city:"Karnal",age:20,"city":"Panipat",
+//     marks:[240,260],
+//     grades:{"sem1":8.4,"sem2":9.0},
+//     change:function(){
+//         console.log(obj.name);
+
+//     },
+//     display
+// };
+
+// function display()
+// {
+//     console.log(obj.name);
+
+// }
+// obj.change();
+// obj.display();
+
+
+//     obj.name="C1";
+
+// console.log(obj.name,obj.city,obj.marks[0]);
+// obj.marks.forEach((item)=>{
+//     console.log(item);
+// })
+// console.log(obj.grades);
+
+
+
+let person1={
+    "full name":"Person name",
+    name:"Person 1",
+    age:20,
+    display
+}
+console.log(person1.name);
+console.log(person1["full name"]);
+let prop="age";
+console.log(person1[prop]);
+
+
+for(let k in person1)
+{
+    console.log(k,person1[k]);
+
+
+}
+
+// //console.log(person1.name,person1.full name)
+function display(){
+
+    console.log(this.name);
+}
+
+// let person2={
+//     name:"Person 2",
+//     age:30,
+//     display
+// }
+// person1.display();
+// person2.display();
+
+
+
+
+
 
 
 
